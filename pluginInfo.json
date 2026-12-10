@@ -1,0 +1,18 @@
+{
+  "repoName": "fpp-shelly",
+  "name": "Shelly Smart Device Control",
+  "author": "Custom",
+  "description": "Control local Shelly relays and smart plugs from FPP Commands, Playlists, and GPIO events.",
+  "homeURL": "https://github.com",
+  "srcURL": "https://github.com",
+  "bugURL": "https://github.com",
+  "allowUpdates": 1,
+  "versions": [
+    {
+      "minFPPVersion": "7.0",
+      "maxFPPVersion": "0",
+      "branch": "main",
+      "sha": ""
+    }
+  ]
+}
