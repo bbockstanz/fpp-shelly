@@ -4,8 +4,8 @@
   "author": "bbockstanz",
   "description": "Control local Shelly relays and smart plugs from FPP Commands, Playlists, and GPIO events.",
   "homeURL": "https://github.com/bbockstanz/fpp-shelly",
-  "srcURL": "https://github.com/bbockstanz/fpp-shelly",
-  "bugURL": "https://github.com/bbockstanz/fpp-shelly",
+  "srcURL": "https://github.com/bbockstanz/fpp-shelly.git",
+  "bugURL": "https://github.com/bbockstanz/fpp-shelly/issues",
   "allowUpdates": 1,
   "versions": [
     {
