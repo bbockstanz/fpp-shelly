@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Shelly Relay Control",
+    "script": "shelly_control.sh",
+    "args": [
+      {
+        "name": "IP",
+        "type": "string",
+        "description": "Shelly IP Address (e.g., 192.168.1.50)"
+      },
+      {
+        "name": "Channel",
+        "type": "int",
+        "default": "0",
+        "min": 0,
+        "max": 7,
+        "description": "Relay Channel (0 for single-relay plugs/switches)"
+      },
+      {
+        "name": "Action",
+        "type": "string",
+        "contents": ["on", "off", "toggle"],
+        "default": "on",
+        "description": "Action (on, off, or toggle)"
+      }
+    ]
+  }
+]
